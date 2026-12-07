@@ -1,0 +1,1718 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="26251" info="Bevallás a társaságiadó-előlegről, az innovációs járulékelőlegről, az energiaellátók jövedelemadó-előlegéről, valamint a növekedési adóhitelről a 2026. évben átalakulással létrejött jogutód adózók, továbbá a társaságiadó-előlegről az átalakulással létrejött vagy megszűnt csoportos társaságiadó-alanyisággal érintett adózók részére." mainDocumentId="26251" major="1" minor="0" mukodesiMod="NORMAL" name="26251" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a társaságiadó-előlegről, az innovációs járulékelőlegről, az energiaellátók jövedelemadó-előlegéről, valamint a növekedési adóhitelről a 2026. évben átalakulással létrejött jogutód adózók, továbbá a társaságiadó-előlegről az átalakulással létrejött vagy megszűnt csoportos társaságiadó-alanyisággal érintett adózók részére." webName="26251" webOnell="false">
+    <Form id="26251" name="26251" webDefaultLength="4" webInfo="Bevallás a társaságiadó-előlegről, az innovációs járulékelőlegről, az energiaellátók jövedelemadó-előlegéről, valamint a növekedési adóhitelről a 2026. évben átalakulással létrejött jogutód adózók, továbbá a társaságiadó-előlegről az átalakulással létrejött vagy megszűnt csoportos társaságiadó-alanyisággal érintett adózók részére." webName="26251">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120015.html" fgroupType="NORMAL" id="120015" name="Adózó adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adó / csoportazonosító száma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C004A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelőd_adószám" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Adózó neve" type="SUBTITLE" wId="FG1_ST2">
+                <Layout type="GROUP" wId="FG1_ST2_G1">
+                    <Layout type="INLINE" wId="FG1_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG1_ST2_G1_I1_IG1">
+                            <Field ariaText="Adózó neve" id="0A0001C005A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózó_név" webLength="12" wId="FG1_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120027.html" fgroupType="NORMAL" id="120027" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C007A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C006A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_név" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C007A" label="Telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_tel" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120055" name="Bevallás jellemzői" wId="FG3">
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001E001A</Fid>
+            <Fid>0A0001E002A</Fid>
+            <Fid>0A0001E005A</Fid>
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Fid>0A0001D006A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001E006A</Fid>
+            <Fid>0A0001E003A</Fid>
+            <Fid>0A0001E004A</Fid>
+            <Fid>0A0001E007A</Fid>
+            <Fid>0A0001E008A</Fid>
+            <Fid>0A0001E009A</Fid>
+            <Fid>0A0001D007A</Fid>
+            <Fid>0A0001D008A</Fid>
+            <Fid>0A0001D009A</Fid>
+            <Fid>0A0001D010A</Fid>
+            <Layout label="Javítani kívánt hibás bevallás adata" type="TITLE" wId="FG3_T1">
+                <Layout type="GROUP" wId="FG3_T1_G1">
+                    <Layout type="INLINE" wId="FG3_T1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T1_G1_I1_IG1">
+                            <Field id="0A0001C002A" label="Hibásnak minősített bevallás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkód" webLength="4" wId="FG3_T1_G1_I1_IG1_F1" calculated="false" default="false" help="D_21371.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Adatok a bevallási időszak meghatározásához" type="TITLE" wId="FG3_T2">
+                <Layout type="GROUP" wId="FG3_T2_G1">
+                    <Layout type="INLINE" wId="FG3_T2_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T2_G1_I1_IG1">
+                            <Field id="0A0001E001A" label="Üzleti év meghatározásának jelölése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="csoport_üzletiévhez" webLength="3" wId="FG3_T2_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_846.html" irids="7" mask="##" maxLength="2" metaType="1" validation="true" valuesListIndex="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T2_G1_I1_IG2">
+                            <Field id="0A0001E002A" label="Jelenleg érvényes mérlegforduló nap, ha eltérő üzleti éves" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="mérlegforduló_dátum" webLength="4" wId="FG3_T2_G1_I1_IG2_F1" calculated="false" default="false" help="D_1791.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG3_T2_G1_I1_IG3">
+                            <Field id="0A0001E005A" label="Átalakulás napja / Csoportos társaságiadó-alany, csoporttagság megszűnésének napja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="átalakulás_nap" webLength="5" wId="FG3_T2_G1_I1_IG3_F1" calculated="false" default="false" help="D_282.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="N - Bevallási időszak naptári éves adózó esetén" type="TITLEGROUP" wId="FG3_TG3">
+                <Layout type="GROUP" wId="FG3_TG3_G1">
+                    <Layout type="INLINE" wId="FG3_TG3_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG3_G1_I1_IG1">
+                            <Field id="0A0001D001A" label="Kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="normálbevtól" webLength="2" wId="FG3_TG3_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                            <Field id="120206" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG3_G1_I1_IG3">
+                            <Field id="0A0001D002A" label="Vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="normálbevig" webLength="2" wId="FG3_TG3_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Ü - Bevallási időszak naptári évtől eltérő üzleti éves adózó esetén" type="TITLEGROUP" wId="FG3_TG4">
+                <Layout type="GROUP" wId="FG3_TG4_G1">
+                    <Layout type="INLINE" wId="FG3_TG4_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG4_G1_I1_IG1">
+                            <Field id="0A0001D003A" label="Kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="üzletibevtól" webLength="2" wId="FG3_TG4_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                            <Field id="120207" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG4_G1_I1_IG3">
+                            <Field id="0A0001D004A" label="Vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="üzletibevig" webLength="2" wId="FG3_TG4_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="E - Bevallási időszak európai részvénytársaságként, európai szövetkezetként naptári vagy eltérő üzleti éves adózó esetén" type="TITLEGROUP" wId="FG3_TG5">
+                <Layout type="GROUP" wId="FG3_TG5_G1">
+                    <Layout type="INLINE" wId="FG3_TG5_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG5_G1_I1_IG1">
+                            <Field id="0A0001D005A" label="Kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="eubevtól" webLength="2" wId="FG3_TG5_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="20##.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                            <Field id="120208" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG5_G1_I1_IG3">
+                            <Field id="0A0001D006A" label="Vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="eubevig" webLength="2" wId="FG3_TG5_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Csoportos társaságiadó-alanyra vonatkozó adatok" type="TITLE" wId="FG3_T6">
+                <Layout type="GROUP" wId="FG3_T6_G1">
+                    <Layout type="INLINE" wId="FG3_T6_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_T6_G1_I1_IG1">
+                            <Field id="0A0001C003A" label="Csoportos társaságiadó-alany jelölése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="CSOPORTKÓD" webLength="3" wId="FG3_T6_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_29306.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="3"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_T6_G1_I1_IG2">
+                            <Field id="0A0001E006A" label="Átalakulással érintett csoportos társaságiadó-alany csoporttagjának adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="csoporttag_adószám" webLength="4" wId="FG3_T6_G1_I1_IG2_F1" calculated="false" default="false" help="D_29309.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG3_T6_G1_I1_IGH3">
+                            <Field id="0A0001E003A" label="Jelölje, ha a csoportos társaságiadó-alany csoporttagjának csoporttagsága jogutód nélküli megszűnéstől eltérő ok miatt szűnik meg" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="CSOPORTKÓD_megszűnés_oka" webLength="12" wId="FG3_T6_G1_I1_IGH3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG3_T6_G1_I1_IGH4">
+                            <Field id="0A0001E004A" label="Jelölje, ha az adóéven belül ismételten csoporttagság megszűnése történt" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="CSOPORTKÓD_megszűnés_ismételt" webLength="12" wId="FG3_T6_G1_I1_IGH4_F1" calculated="false" default="false" help="D_29314.html" irids="9" metaType="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="További adatok" type="TITLE" wId="FG3_T7">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG3_T7_V1">
+                    <Field id="0A0001E007A" label="Adóelőleg, illetve járulékelőleg meghatározásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="járulékmód" webLength="4" wId="FG3_T7_V1_F1" calculated="false" default="false" dynList="false" help="D_1789.html" irids="8" maxLength="2" metaType="1" validation="true" valuesListIndex="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG3_T7_H2">
+                    <Field id="0A0001E008A" label="Növekedési adóhitel alkalmazásának jelölése" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="növhitel" webLength="4" wId="FG3_T7_H2_F1" calculated="false" default="false" help="D_25446.html" irids="9" metaType="4"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG3_T7_H3">
+                    <Field id="0A0001E009A" label="Jelölje, ha nem alanya a társasági adónak (kisvállalati adó alanya)" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="kisvalany" webLength="4" wId="FG3_T7_H3_F1" calculated="false" default="false" help="D_24733.html" irids="9" metaType="4"/>
+                </Layout>
+            </Layout>
+            <Layout label="Kitöltött menüpontok száma" type="SUBTITLE" wId="FG3_ST8">
+                <Layout type="GROUP" wId="FG3_ST8_G1">
+                    <Layout type="INLINE" wId="FG3_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG1">
+                            <Field id="0A0001D007A" label="[01]" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Flap01" webLength="1" wId="FG3_ST8_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="4" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG2">
+                            <Field id="0A0001D008A" label="[02]" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Flap02" webLength="1" wId="FG3_ST8_G1_I1_IG2_F1" calculated="true" default="false" irids="3" maxLength="4" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG3">
+                            <Field id="0A0001D009A" label="[03]" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Flap03" webLength="1" wId="FG3_ST8_G1_I1_IG3_F1" calculated="true" default="false" irids="3" maxLength="4" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG4">
+                            <Field id="0A0001D010A" label="[04]" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Flap04" webLength="1" wId="FG3_ST8_G1_I1_IG4_F1" calculated="true" default="false" irids="3" maxLength="4" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout longLabel="false" type="VERTICAL" wId="FG3_V9">
+                <Field id="120276" label="TÁRSASÁGIADÓ-ELŐLEG [01] " mandatory="false" readonly="false" searcher="false" type="LINK" wId="FG3_V9_F1" calculated="false" default="false" irids="0" metaType="0">
+                    <FGroupId>120002</FGroupId>
+                </Field>
+            </Layout>
+            <Layout longLabel="false" type="VERTICAL" wId="FG3_V10">
+                <Field id="120261" label="INNOVÁCIÓS JÁRULÉKELŐLEG [02]" mandatory="false" readonly="false" searcher="false" type="LINK" wId="FG3_V10_F1" calculated="false" default="false" irids="0" metaType="0">
+                    <FGroupId>120005</FGroupId>
+                </Field>
+            </Layout>
+            <Layout longLabel="false" type="VERTICAL" wId="FG3_V11">
+                <Field id="120262" label="ENERGIAELLÁTÓK JÖVEDELEMADÓ-ELŐLEGE [03]" mandatory="false" readonly="false" searcher="false" type="LINK" wId="FG3_V11_F1" calculated="false" default="false" irids="0" metaType="0">
+                    <FGroupId>120010</FGroupId>
+                </Field>
+            </Layout>
+            <Layout longLabel="false" type="VERTICAL" wId="FG3_V12">
+                <Field id="120263" label="NÖVEKEDÉSI ADÓHITEL [04]" mandatory="false" readonly="false" searcher="false" type="LINK" wId="FG3_V12_F1" calculated="false" default="false" irids="0" metaType="0">
+                    <FGroupId>120012</FGroupId>
+                </Field>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="(A) A társaságiadóelőleg-kötelezettség meghatározása" wId="FG4">
+            <Fid>0B0001C0001EA</Fid>
+            <Fid>0B0001C0002EA</Fid>
+            <Fid>0B0001C0003EA</Fid>
+            <Layout label="01. Jogelőd(ök)/csoportos társaságiadó-alany által az adóévre bevallott adóelőleg" type="SUBTITLE" wId="FG4_ST1">
+                <Layout type="GROUP" wId="FG4_ST1_G1">
+                    <Layout type="INLINE" wId="FG4_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG1">
+                            <Field ariaText="01. Jogelőd(ök)/csoportos társaságiadó-alany által az adóévre bevallott adóelőleg" id="0B0001C0001EA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]E1" webLength="4" wId="FG4_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="02. Jogelőd(ök)/csoportos társaságiadó-alany éves(ített) adóelőleg-kötelezettsége" type="SUBTITLE" wId="FG4_ST2">
+                <Layout type="GROUP" wId="FG4_ST2_G1">
+                    <Layout type="INLINE" wId="FG4_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST2_G1_I1_IG1">
+                            <Field ariaText="02. Jogelőd(ök)/csoportos társaságiadó-alany éves(ített) adóelőleg-kötelezettsége" id="0B0001C0002EA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]E2" webLength="4" wId="FG4_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="03. Jogutód/csoporttag, csoportos társaságiadó-alany éves adóelőleg-kötelezettsége (02. sor alapján)" type="SUBTITLE" wId="FG4_ST3">
+                <Layout type="GROUP" wId="FG4_ST3_G1">
+                    <Layout type="INLINE" wId="FG4_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG1">
+                            <Field ariaText="03. Jogutód/csoporttag, csoportos társaságiadó-alany éves adóelőleg-kötelezettsége (02. sor alapján)" id="0B0001C0003EA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]E3" webLength="4" wId="FG4_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120003" name="(B) A társaságiadóelőleg-kötelezettség összege (adónem-kód: 101)" wId="FG5">
+            <Fid>0B0001D001A</Fid>
+            <Fid>0B0001D002A</Fid>
+            <Fid>0B0001D0004JA</Fid>
+            <Fid>0B0001D0005JA</Fid>
+            <Fid>0B0001D0006JA</Fid>
+            <Fid>0B0001D0007JA</Fid>
+            <Fid>0B0001D0008JA</Fid>
+            <Fid>0B0001D0009JA</Fid>
+            <Fid>0B0001D0010JA</Fid>
+            <Fid>0B0001D0011JA</Fid>
+            <Fid>0B0001D0012JA</Fid>
+            <Fid>0B0001D0013JA</Fid>
+            <Fid>0B0001D0014JA</Fid>
+            <Fid>0B0001D0015JA</Fid>
+            <Fid>0B0001D0016JA</Fid>
+            <Fid>0B0001D0017JA</Fid>
+            <Fid>0B0001D0018JA</Fid>
+            <Fid>0B0001D0019JA</Fid>
+            <Fid>0B0001D0020JA</Fid>
+            <Fid>0B0001D0021JA</Fid>
+            <Fid>0B0001D0022JA</Fid>
+            <Fid>0B0001D0023JA</Fid>
+            <Fid>0B0001D0024JA</Fid>
+            <Fid>0B0001D0025JA</Fid>
+            <Fid>0B0001D0026JA</Fid>
+            <Fid>0B0001D0027JA</Fid>
+            <Fid>0B0001D0028JA</Fid>
+            <Fid>0B0001D0029JA</Fid>
+            <Fid>0B0001D0030JA</Fid>
+            <Fid>0B0001D0031JA</Fid>
+            <Fid>0B0001D0032JA</Fid>
+            <Fid>0B0001D0033JA</Fid>
+            <Fid>0B0001D0034JA</Fid>
+            <Layout type="HORIZONTAL" wId="FG5_H1">
+                <Field id="0B0001D001A" label="A bevallásra kötelezett kódja" labelGrid="3" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Kötkód_01lap" webLength="2" wId="FG5_H1_F1" calculated="false" default="false" dynList="false" help="D_1621.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG5_H2">
+                <Field id="0B0001D002A" label="Jelölje, ha az első érintett hónapra/negyedévre is kíván előleget feltüntetni" labelGrid="4" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="elsőben_igen_01lap" webLength="12" wId="FG5_H2_F1" calculated="false" default="false" help="D_28596.html" irids="9" metaType="4"/>
+            </Layout>
+            <Layout label="2026. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG5_ST3">
+                <Layout type="GROUP" wId="FG5_ST3_G1">
+                    <Layout type="INLINE" wId="FG5_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG1">
+                            <Field id="0B0001D0004JA" label="2026. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J4" webLength="4" wId="FG5_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG2">
+                            <Field id="0B0001D0005JA" label="2026. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J5" webLength="4" wId="FG5_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG3">
+                            <Field id="0B0001D0006JA" label="2026. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J6" webLength="4" wId="FG5_ST3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG4">
+                            <Field id="0B0001D0007JA" label="2026. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J7" webLength="4" wId="FG5_ST3_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG5">
+                            <Field id="0B0001D0008JA" label="2026. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J8" webLength="4" wId="FG5_ST3_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG6">
+                            <Field id="0B0001D0009JA" label="2026. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J9" webLength="4" wId="FG5_ST3_G1_I1_IG6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG7">
+                            <Field id="0B0001D0010JA" label="2026. július" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J10" webLength="4" wId="FG5_ST3_G1_I1_IG7_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG8">
+                            <Field id="0B0001D0011JA" label="2026. augusztus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J11" webLength="4" wId="FG5_ST3_G1_I1_IG8_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG9">
+                            <Field id="0B0001D0012JA" label="2026. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J12" webLength="4" wId="FG5_ST3_G1_I1_IG9_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG10">
+                            <Field id="0B0001D0013JA" label="2026. október" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J13" webLength="4" wId="FG5_ST3_G1_I1_IG10_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG11">
+                            <Field id="0B0001D0014JA" label="2026. november" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J14" webLength="4" wId="FG5_ST3_G1_I1_IG11_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG12">
+                            <Field id="0B0001D0015JA" label="2026. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J15" webLength="4" wId="FG5_ST3_G1_I1_IG12_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2027. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG5_ST4">
+                <Layout type="GROUP" wId="FG5_ST4_G1">
+                    <Layout type="INLINE" wId="FG5_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG1">
+                            <Field id="0B0001D0016JA" label="2027. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J16" webLength="4" wId="FG5_ST4_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG2">
+                            <Field id="0B0001D0017JA" label="2027. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J17" webLength="4" wId="FG5_ST4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG3">
+                            <Field id="0B0001D0018JA" label="2027. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J18" webLength="4" wId="FG5_ST4_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG4">
+                            <Field id="0B0001D0019JA" label="2027. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J19" webLength="4" wId="FG5_ST4_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG5">
+                            <Field id="0B0001D0020JA" label="2027. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J20" webLength="4" wId="FG5_ST4_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG6">
+                            <Field id="0B0001D0021JA" label="2027. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J21" webLength="4" wId="FG5_ST4_G1_I1_IG6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG7">
+                            <Field id="0B0001D0022JA" label="2027. július" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J22" webLength="4" wId="FG5_ST4_G1_I1_IG7_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG8">
+                            <Field id="0B0001D0023JA" label="2027. augusztus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J23" webLength="4" wId="FG5_ST4_G1_I1_IG8_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG9">
+                            <Field id="0B0001D0024JA" label="2027. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J24" webLength="4" wId="FG5_ST4_G1_I1_IG9_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG10">
+                            <Field id="0B0001D0025JA" label="2027. október" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J25" webLength="4" wId="FG5_ST4_G1_I1_IG10_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG11">
+                            <Field id="0B0001D0026JA" label="2027. november" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J26" webLength="4" wId="FG5_ST4_G1_I1_IG11_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST4_G1_I1_IG12">
+                            <Field id="0B0001D0027JA" label="2027. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J27" webLength="4" wId="FG5_ST4_G1_I1_IG12_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2028. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG5_ST5">
+                <Layout type="GROUP" wId="FG5_ST5_G1">
+                    <Layout type="INLINE" wId="FG5_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST5_G1_I1_IG1">
+                            <Field id="0B0001D0028JA" label="2028. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J28" webLength="4" wId="FG5_ST5_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST5_G1_I1_IG2">
+                            <Field id="0B0001D0029JA" label="2028. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J29" webLength="4" wId="FG5_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST5_G1_I1_IG3">
+                            <Field id="0B0001D0030JA" label="2028. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J30" webLength="4" wId="FG5_ST5_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST5_G1_I1_IG4">
+                            <Field id="0B0001D0031JA" label="2028. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J31" webLength="4" wId="FG5_ST5_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST5_G1_I1_IG5">
+                            <Field id="0B0001D0032JA" label="2028. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J32" webLength="4" wId="FG5_ST5_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST5_G1_I1_IG6">
+                            <Field id="0B0001D0033JA" label="2028. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J33" webLength="4" wId="FG5_ST5_G1_I1_IG6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="ÖSSZESEN" type="SUBTITLE" wId="FG5_ST6">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG5_ST6_V1">
+                    <Field ariaText="ÖSSZESEN" id="0B0001D0034JA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]J34" webLength="4" wId="FG5_ST6_V1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120005.html" fgroupType="NORMAL" id="120005" name="(A) Az innovációs járulékelőleg-kötelezettség meghatározása" wId="FG6">
+            <Fid>0C0001C0001AA</Fid>
+            <Fid>0C0001C0002AA</Fid>
+            <Layout label="01. Jogelőd(ök) által az adóévre bevallott járulékelőleg " type="SUBTITLE" wId="FG6_ST1">
+                <Layout type="GROUP" wId="FG6_ST1_G1">
+                    <Layout type="INLINE" wId="FG6_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST1_G1_I1_IG1">
+                            <Field ariaText="01. Jogelőd(ök) által az adóévre bevallott járulékelőleg " id="0C0001C0001AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A1" webLength="4" wId="FG6_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="02. Jogutód éves járulékelőleg-kötelezettsége (01. sor alapján)" type="SUBTITLE" wId="FG6_ST2">
+                <Layout type="GROUP" wId="FG6_ST2_G1">
+                    <Layout type="INLINE" wId="FG6_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_ST2_G1_I1_IG1">
+                            <Field ariaText="02. Jogutód éves járulékelőleg-kötelezettsége (01. sor alapján)" id="0C0001C0002AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A2" webLength="4" wId="FG6_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="6" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120006" name="(B) Az innovációs járulékelőleg-kötelezettség összege (adónem-kód: 184)" wId="FG7">
+            <Fid>0C0001D001A</Fid>
+            <Fid>0C0001D0003AA</Fid>
+            <Fid>0C0001D0004AA</Fid>
+            <Fid>0C0001D0005AA</Fid>
+            <Fid>0C0001D0006AA</Fid>
+            <Fid>0C0001D0007AA</Fid>
+            <Fid>0C0001D0008AA</Fid>
+            <Fid>0C0001D0009AA</Fid>
+            <Fid>0C0001D0010AA</Fid>
+            <Fid>0C0001D0011AA</Fid>
+            <Fid>0C0001D0012AA</Fid>
+            <Fid>0C0001D0013AA</Fid>
+            <Fid>0C0001D0014AA</Fid>
+            <Fid>0C0001D0015AA</Fid>
+            <Fid>0C0001D0016AA</Fid>
+            <Fid>0C0001D0017AA</Fid>
+            <Fid>0C0001D0018AA</Fid>
+            <Fid>0C0001D0019AA</Fid>
+            <Fid>0C0001D0020AA</Fid>
+            <Fid>0C0001D0021AA</Fid>
+            <Fid>0C0001D0022AA</Fid>
+            <Fid>0C0001D0023AA</Fid>
+            <Fid>0C0001D0024AA</Fid>
+            <Fid>0C0001D0025AA</Fid>
+            <Fid>0C0001D0026AA</Fid>
+            <Fid>0C0001D0027AA</Fid>
+            <Fid>0C0001D0028AA</Fid>
+            <Fid>0C0001D0029AA</Fid>
+            <Fid>0C0001D0030AA</Fid>
+            <Fid>0C0001D0031AA</Fid>
+            <Fid>0C0001D0032AA</Fid>
+            <Fid>0C0001D0033AA</Fid>
+            <Layout type="HORIZONTAL" wId="FG7_H1">
+                <Field id="0C0001D001A" label="Jelölje, ha az első érintett negyedévre is kíván előleget feltüntetni" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="elsőben_igen_02lap" webLength="12" wId="FG7_H1_F1" calculated="false" default="false" help="D_28597.html" irids="9" metaType="4"/>
+            </Layout>
+            <Layout label="2026. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG7_ST2">
+                <Layout type="GROUP" wId="FG7_ST2_G1">
+                    <Layout type="INLINE" wId="FG7_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG1">
+                            <Field id="0C0001D0003AA" label="2026. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A3" webLength="4" wId="FG7_ST2_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG2">
+                            <Field id="0C0001D0004AA" label="2026. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A4" webLength="4" wId="FG7_ST2_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG3">
+                            <Field id="0C0001D0005AA" label="2026. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A5" webLength="4" wId="FG7_ST2_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG4">
+                            <Field id="0C0001D0006AA" label="2026. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A6" webLength="4" wId="FG7_ST2_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG5">
+                            <Field id="0C0001D0007AA" label="2026. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A7" webLength="4" wId="FG7_ST2_G1_I1_IG5_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG6">
+                            <Field id="0C0001D0008AA" label="2026. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A8" webLength="4" wId="FG7_ST2_G1_I1_IG6_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG7">
+                            <Field id="0C0001D0009AA" label="2026. július" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A9" webLength="4" wId="FG7_ST2_G1_I1_IG7_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG8">
+                            <Field id="0C0001D0010AA" label="2026. augusztus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A10" webLength="4" wId="FG7_ST2_G1_I1_IG8_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG9">
+                            <Field id="0C0001D0011AA" label="2026. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A11" webLength="4" wId="FG7_ST2_G1_I1_IG9_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG10">
+                            <Field id="0C0001D0012AA" label="2026. október" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A12" webLength="4" wId="FG7_ST2_G1_I1_IG10_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG11">
+                            <Field id="0C0001D0013AA" label="2026. november" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A13" webLength="4" wId="FG7_ST2_G1_I1_IG11_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG12">
+                            <Field id="0C0001D0014AA" label="2026. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A14" webLength="4" wId="FG7_ST2_G1_I1_IG12_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2027. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG7_ST3">
+                <Layout type="GROUP" wId="FG7_ST3_G1">
+                    <Layout type="INLINE" wId="FG7_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG1">
+                            <Field id="0C0001D0015AA" label="2027. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A15" webLength="4" wId="FG7_ST3_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG2">
+                            <Field id="0C0001D0016AA" label="2027. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A16" webLength="4" wId="FG7_ST3_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG3">
+                            <Field id="0C0001D0017AA" label="2027. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A17" webLength="4" wId="FG7_ST3_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG4">
+                            <Field id="0C0001D0018AA" label="2027. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A18" webLength="4" wId="FG7_ST3_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG5">
+                            <Field id="0C0001D0019AA" label="2027. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A19" webLength="4" wId="FG7_ST3_G1_I1_IG5_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG6">
+                            <Field id="0C0001D0020AA" label="2027. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A20" webLength="4" wId="FG7_ST3_G1_I1_IG6_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG7">
+                            <Field id="0C0001D0021AA" label="2027. július" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A21" webLength="4" wId="FG7_ST3_G1_I1_IG7_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG8">
+                            <Field id="0C0001D0022AA" label="2027. augusztus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A22" webLength="4" wId="FG7_ST3_G1_I1_IG8_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG9">
+                            <Field id="0C0001D0023AA" label="2027. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A23" webLength="4" wId="FG7_ST3_G1_I1_IG9_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG10">
+                            <Field id="0C0001D0024AA" label="2027. október" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A24" webLength="4" wId="FG7_ST3_G1_I1_IG10_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG11">
+                            <Field id="0C0001D0025AA" label="2027. november" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A25" webLength="4" wId="FG7_ST3_G1_I1_IG11_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST3_G1_I1_IG12">
+                            <Field id="0C0001D0026AA" label="2027. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A26" webLength="4" wId="FG7_ST3_G1_I1_IG12_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2028. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG7_ST4">
+                <Layout type="GROUP" wId="FG7_ST4_G1">
+                    <Layout type="INLINE" wId="FG7_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST4_G1_I1_IG1">
+                            <Field id="0C0001D0027AA" label="2028. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A27" webLength="4" wId="FG7_ST4_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST4_G1_I1_IG2">
+                            <Field id="0C0001D0028AA" label="2028. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A28" webLength="4" wId="FG7_ST4_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST4_G1_I1_IG3">
+                            <Field id="0C0001D0029AA" label="2028. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A29" webLength="4" wId="FG7_ST4_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST4_G1_I1_IG4">
+                            <Field id="0C0001D0030AA" label="2028. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A30" webLength="4" wId="FG7_ST4_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST4_G1_I1_IG5">
+                            <Field id="0C0001D0031AA" label="2028. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A31" webLength="4" wId="FG7_ST4_G1_I1_IG5_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST4_G1_I1_IG6">
+                            <Field id="0C0001D0032AA" label="2028. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A32" webLength="4" wId="FG7_ST4_G1_I1_IG6_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="ÖSSZESEN" type="SUBTITLE" wId="FG7_ST5">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_ST5_V1">
+                    <Field ariaText="ÖSSZESEN" id="0C0001D0033AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A33" webLength="4" wId="FG7_ST5_V1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="7" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120010.html" fgroupType="NORMAL" id="120010" name="(A) Az energiaellátók jövedelemadó-előleg kötelezettségének meghatározása" wId="FG8">
+            <Fid>0D0001C0001AA</Fid>
+            <Fid>0D0001C0002AA</Fid>
+            <Fid>0D0001C0003AA</Fid>
+            <Layout label="01. Jogelőd(ök) által az adóévre bevallott jövedelemadó-előleg" type="SUBTITLE" wId="FG8_ST1">
+                <Layout type="GROUP" wId="FG8_ST1_G1">
+                    <Layout type="INLINE" wId="FG8_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG8_ST1_G1_I1_IG1">
+                            <Field ariaText="01. Jogelőd(ök) által az adóévre bevallott jövedelemadó-előleg" id="0D0001C0001AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A1" webLength="4" wId="FG8_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="02. Jogelőd(ök) éves(ített) jövedelemadó-előleg kötelezettsége" type="SUBTITLE" wId="FG8_ST2">
+                <Layout type="GROUP" wId="FG8_ST2_G1">
+                    <Layout type="INLINE" wId="FG8_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG8_ST2_G1_I1_IG1">
+                            <Field ariaText="02. Jogelőd(ök) éves(ített) jövedelemadó-előleg kötelezettsége" id="0D0001C0002AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A2" webLength="4" wId="FG8_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="03. Jogutód éves jövedelemadó-előleg kötelezettsége (02. sor alapján)" type="SUBTITLE" wId="FG8_ST3">
+                <Layout type="GROUP" wId="FG8_ST3_G1">
+                    <Layout type="INLINE" wId="FG8_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG8_ST3_G1_I1_IG1">
+                            <Field ariaText="03. Jogutód éves jövedelemadó-előleg kötelezettsége (02. sor alapján)" id="0D0001C0003AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A3" webLength="4" wId="FG8_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="8" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120011" name="(B) Az energiaellátók jövedelemadó-előleg kötelezettségének összege (adónem-kód: 232)" wId="FG9">
+            <Fid>0D0001D001A</Fid>
+            <Fid>0D0001D002A</Fid>
+            <Fid>0D0001D0010AA</Fid>
+            <Fid>0D0001D0011AA</Fid>
+            <Fid>0D0001D0012AA</Fid>
+            <Fid>0D0001D0013AA</Fid>
+            <Fid>0D0001D0014AA</Fid>
+            <Fid>0D0001D0015AA</Fid>
+            <Fid>0D0001D0016AA</Fid>
+            <Fid>0D0001D0017AA</Fid>
+            <Fid>0D0001D0018AA</Fid>
+            <Fid>0D0001D0019AA</Fid>
+            <Fid>0D0001D0020AA</Fid>
+            <Fid>0D0001D0021AA</Fid>
+            <Fid>0D0001D0022AA</Fid>
+            <Fid>0D0001D0023AA</Fid>
+            <Fid>0D0001D0024AA</Fid>
+            <Fid>0D0001D0025AA</Fid>
+            <Fid>0D0001D0026AA</Fid>
+            <Fid>0D0001D0027AA</Fid>
+            <Fid>0D0001D0028AA</Fid>
+            <Fid>0D0001D0029AA</Fid>
+            <Fid>0D0001D0030AA</Fid>
+            <Fid>0D0001D0031AA</Fid>
+            <Fid>0D0001D0032AA</Fid>
+            <Fid>0D0001D0033AA</Fid>
+            <Fid>0D0001D0034AA</Fid>
+            <Fid>0D0001D0035AA</Fid>
+            <Fid>0D0001D0036AA</Fid>
+            <Fid>0D0001D0037AA</Fid>
+            <Fid>0D0001D0038AA</Fid>
+            <Fid>0D0001D0039AA</Fid>
+            <Fid>0D0001D0040AA</Fid>
+            <Layout type="HORIZONTAL" wId="FG9_H1">
+                <Field id="0D0001D001A" label="A bevallásra kötelezett kódja" labelGrid="3" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="Kötkód_03lap" webLength="2" wId="FG9_H1_F1" calculated="false" default="false" dynList="false" help="D_24911.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="5"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG9_H2">
+                <Field id="0D0001D002A" label="Jelölje, ha az első érintett hónapra/negyedévre is kíván előleget feltüntetni" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="elsőben_igen_03lap" webLength="12" wId="FG9_H2_F1" calculated="false" default="false" help="D_28598.html" irids="9" metaType="4"/>
+            </Layout>
+            <Layout label="2026. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG9_ST3">
+                <Layout type="GROUP" wId="FG9_ST3_G1">
+                    <Layout type="INLINE" wId="FG9_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG1">
+                            <Field id="0D0001D0010AA" label="2026. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A10" webLength="4" wId="FG9_ST3_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG2">
+                            <Field id="0D0001D0011AA" label="2026. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A11" webLength="4" wId="FG9_ST3_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG3">
+                            <Field id="0D0001D0012AA" label="2026. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A12" webLength="4" wId="FG9_ST3_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG4">
+                            <Field id="0D0001D0013AA" label="2026. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A13" webLength="4" wId="FG9_ST3_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG5">
+                            <Field id="0D0001D0014AA" label="2026. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A14" webLength="4" wId="FG9_ST3_G1_I1_IG5_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG6">
+                            <Field id="0D0001D0015AA" label="2026. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A15" webLength="4" wId="FG9_ST3_G1_I1_IG6_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG7">
+                            <Field id="0D0001D0016AA" label="2026. július" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A16" webLength="4" wId="FG9_ST3_G1_I1_IG7_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG8">
+                            <Field id="0D0001D0017AA" label="2026. augusztus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A17" webLength="4" wId="FG9_ST3_G1_I1_IG8_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG9">
+                            <Field id="0D0001D0018AA" label="2026. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A18" webLength="4" wId="FG9_ST3_G1_I1_IG9_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG10">
+                            <Field id="0D0001D0019AA" label="2026. október" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A19" webLength="4" wId="FG9_ST3_G1_I1_IG10_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG11">
+                            <Field id="0D0001D0020AA" label="2026. november" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A20" webLength="4" wId="FG9_ST3_G1_I1_IG11_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST3_G1_I1_IG12">
+                            <Field id="0D0001D0021AA" label="2026. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A21" webLength="4" wId="FG9_ST3_G1_I1_IG12_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2027. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG9_ST4">
+                <Layout type="GROUP" wId="FG9_ST4_G1">
+                    <Layout type="INLINE" wId="FG9_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG1">
+                            <Field id="0D0001D0022AA" label="2027. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A22" webLength="4" wId="FG9_ST4_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG2">
+                            <Field id="0D0001D0023AA" label="2027. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A23" webLength="4" wId="FG9_ST4_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG3">
+                            <Field id="0D0001D0024AA" label="2027. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A24" webLength="4" wId="FG9_ST4_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG4">
+                            <Field id="0D0001D0025AA" label="2027. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A25" webLength="4" wId="FG9_ST4_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG5">
+                            <Field id="0D0001D0026AA" label="2027. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A26" webLength="4" wId="FG9_ST4_G1_I1_IG5_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG6">
+                            <Field id="0D0001D0027AA" label="2027. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A27" webLength="4" wId="FG9_ST4_G1_I1_IG6_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG7">
+                            <Field id="0D0001D0028AA" label="2027. július" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A28" webLength="4" wId="FG9_ST4_G1_I1_IG7_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG8">
+                            <Field id="0D0001D0029AA" label="2027. augusztus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A29" webLength="4" wId="FG9_ST4_G1_I1_IG8_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG9">
+                            <Field id="0D0001D0030AA" label="2027. szeptember" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A30" webLength="4" wId="FG9_ST4_G1_I1_IG9_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG10">
+                            <Field id="0D0001D0031AA" label="2027. október" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A31" webLength="4" wId="FG9_ST4_G1_I1_IG10_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG11">
+                            <Field id="0D0001D0032AA" label="2027. november" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A32" webLength="4" wId="FG9_ST4_G1_I1_IG11_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST4_G1_I1_IG12">
+                            <Field id="0D0001D0033AA" label="2027. december" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A33" webLength="4" wId="FG9_ST4_G1_I1_IG12_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2028. évi előleggel érintett hónapok" type="SUBTITLE" wId="FG9_ST5">
+                <Layout type="GROUP" wId="FG9_ST5_G1">
+                    <Layout type="INLINE" wId="FG9_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST5_G1_I1_IG1">
+                            <Field id="0D0001D0034AA" label="2028. január" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A34" webLength="4" wId="FG9_ST5_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST5_G1_I1_IG2">
+                            <Field id="0D0001D0035AA" label="2028. február" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A35" webLength="4" wId="FG9_ST5_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST5_G1_I1_IG3">
+                            <Field id="0D0001D0036AA" label="2028. március" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A36" webLength="4" wId="FG9_ST5_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST5_G1_I1_IG4">
+                            <Field id="0D0001D0037AA" label="2028. április" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A37" webLength="4" wId="FG9_ST5_G1_I1_IG4_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST5_G1_I1_IG5">
+                            <Field id="0D0001D0038AA" label="2028. május" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A38" webLength="4" wId="FG9_ST5_G1_I1_IG5_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_ST5_G1_I1_IG6">
+                            <Field id="0D0001D0039AA" label="2028. június" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A39" webLength="4" wId="FG9_ST5_G1_I1_IG6_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="ÖSSZESEN" type="SUBTITLE" wId="FG9_ST6">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG9_ST6_V1">
+                    <Field ariaText="ÖSSZESEN" id="0D0001D0040AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[03]A40" webLength="4" wId="FG9_ST6_V1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="9" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120012.html" fgroupType="NORMAL" id="120012" name="(A) A növekedési adóhitel összegére jutó, még fizetendő adó meghatározása" wId="FG10">
+            <Fid>0E0001C0001AA</Fid>
+            <Fid>0E0001C0002AA</Fid>
+            <Fid>0E0001C0003AA</Fid>
+            <Fid>0E0001C0004AA</Fid>
+            <Layout label="01. Jogelőd(ök) által bevallott növekedési adóhitel összege" type="SUBTITLE" wId="FG10_ST1">
+                <Layout type="GROUP" wId="FG10_ST1_G1">
+                    <Layout type="INLINE" wId="FG10_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_ST1_G1_I1_IG1">
+                            <Field ariaText="01. Jogelőd(ök) által bevallott növekedési adóhitel összege" id="0E0001C0001AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A1" webLength="4" wId="FG10_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="02. Jogelőd(ök) által bevallott növekedési adóhitel összegére jutó adó összege" type="SUBTITLE" wId="FG10_ST2">
+                <Layout type="GROUP" wId="FG10_ST2_G1">
+                    <Layout type="INLINE" wId="FG10_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_ST2_G1_I1_IG1">
+                            <Field ariaText="02. Jogelőd(ök) által bevallott növekedési adóhitel összegére jutó adó összege" id="0E0001C0002AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A2" webLength="4" wId="FG10_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="03. Jogelőd(ök) által, a növekedési adóhitel összegére jutó, megfizetett adó összege" type="SUBTITLE" wId="FG10_ST3">
+                <Layout type="GROUP" wId="FG10_ST3_G1">
+                    <Layout type="INLINE" wId="FG10_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_ST3_G1_I1_IG1">
+                            <Field ariaText="03. Jogelőd(ök) által, a növekedési adóhitel összegére jutó, megfizetett adó összege" id="0E0001C0003AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A3" webLength="4" wId="FG10_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="04. A jogutódnál a növekedési adóhitel összegére jutó, meg nem fizetett adó összege (02. - 03.)" type="SUBTITLE" wId="FG10_ST4">
+                <Layout type="GROUP" wId="FG10_ST4_G1">
+                    <Layout type="INLINE" wId="FG10_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_ST4_G1_I1_IG1">
+                            <Field ariaText="04. A jogutódnál a növekedési adóhitel összegére jutó, meg nem fizetett adó összege (02. - 03.)" id="0E0001C0004AA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A4" webLength="4" wId="FG10_ST4_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="10" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120013.html" fgroupType="NORMAL" id="120013" name="(B) A növekedési adóhitel összegére jutó, még fizetendő adó összege (adónemkód: 101)" wId="FG11">
+            <Fid>0E0001D0010AA</Fid>
+            <Fid>0E0001D0011AA</Fid>
+            <Fid>0E0001D0012AA</Fid>
+            <Fid>0E0001D0013AA</Fid>
+            <Fid>0E0001D0014AA</Fid>
+            <Fid>0E0001D0015AA</Fid>
+            <Fid>0E0001D0016AA</Fid>
+            <Fid>0E0001D0017AA</Fid>
+            <Fid>0E0001D0018AA</Fid>
+            <Fid>0E0001D0019AA</Fid>
+            <Fid>0E0001D0020AA</Fid>
+            <Fid>0E0001D0021AA</Fid>
+            <Fid>0E0001D0022AA</Fid>
+            <Fid>0E0001D0023AA</Fid>
+            <Fid>0E0001D0024AA</Fid>
+            <Fid>0E0001D0025AA</Fid>
+            <Fid>0E0001D0026AA</Fid>
+            <Fid>0E0001D0027AA</Fid>
+            <Fid>0E0001D0028AA</Fid>
+            <Fid>0E0001D0029AA</Fid>
+            <Fid>0E0001D0030AA</Fid>
+            <Fid>0E0001D0031AA</Fid>
+            <Fid>0E0001D0032AA</Fid>
+            <Fid>0E0001D0033AA</Fid>
+            <Fid>0E0001D0034AA</Fid>
+            <Fid>0E0001D0035AA</Fid>
+            <Fid>0E0001D0036AA</Fid>
+            <Fid>0E0001D0037AA</Fid>
+            <Fid>0E0001D0038AA</Fid>
+            <Fid>0E0001D0039AA</Fid>
+            <Fid>0E0001D0040AA</Fid>
+            <Fid>0E0001D0041AA</Fid>
+            <Fid>0E0001D0042AA</Fid>
+            <Fid>0E0001D0043AA</Fid>
+            <Fid>0E0001D0044AA</Fid>
+            <Layout label="2026. évi fizetendő adóval érintett hónapok" type="SUBTITLE" wId="FG11_ST1">
+                <Layout type="GROUP" wId="FG11_ST1_G1">
+                    <Layout type="INLINE" wId="FG11_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP">
+                            <Field id="120283" mandatory="false" readonly="false" searcher="false" separatorType="BEHUZAS" separatorValue=" " style="" type="SEPARATOR" webLength="4" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG2">
+                            <Field id="0E0001D0010AA" label="2026. február" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A10" webLength="4" wId="FG11_ST1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG3">
+                            <Field id="0E0001D0011AA" label="2026. március" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A11" webLength="4" wId="FG11_ST1_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG4">
+                            <Field id="0E0001D0012AA" label="2026. április" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A12" webLength="4" wId="FG11_ST1_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG5">
+                            <Field id="0E0001D0013AA" label="2026. május" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A13" webLength="4" wId="FG11_ST1_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG6">
+                            <Field id="0E0001D0014AA" label="2026. június" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A14" webLength="4" wId="FG11_ST1_G1_I1_IG6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG7">
+                            <Field id="0E0001D0015AA" label="2026. július" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A15" webLength="4" wId="FG11_ST1_G1_I1_IG7_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG8">
+                            <Field id="0E0001D0016AA" label="2026. augusztus" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A16" webLength="4" wId="FG11_ST1_G1_I1_IG8_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG9">
+                            <Field id="0E0001D0017AA" label="2026. szeptember" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A17" webLength="4" wId="FG11_ST1_G1_I1_IG9_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG10">
+                            <Field id="0E0001D0018AA" label="2026. október" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A18" webLength="4" wId="FG11_ST1_G1_I1_IG10_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG11">
+                            <Field id="0E0001D0019AA" label="2026. november" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A19" webLength="4" wId="FG11_ST1_G1_I1_IG11_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST1_G1_I1_IG12">
+                            <Field id="0E0001D0020AA" label="2026. december" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A20" webLength="4" wId="FG11_ST1_G1_I1_IG12_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2027. évi fizetendő adóval érintett hónapok" type="SUBTITLE" wId="FG11_ST2">
+                <Layout type="GROUP" wId="FG11_ST2_G1">
+                    <Layout type="INLINE" wId="FG11_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG1">
+                            <Field id="0E0001D0021AA" label="2027. január" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A21" webLength="4" wId="FG11_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG2">
+                            <Field id="0E0001D0022AA" label="2027. február" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A22" webLength="4" wId="FG11_ST2_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG3">
+                            <Field id="0E0001D0023AA" label="2027. március" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A23" webLength="4" wId="FG11_ST2_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG4">
+                            <Field id="0E0001D0024AA" label="2027. április" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A24" webLength="4" wId="FG11_ST2_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG5">
+                            <Field id="0E0001D0025AA" label="2027. május" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A25" webLength="4" wId="FG11_ST2_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG6">
+                            <Field id="0E0001D0026AA" label="2027. június" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A26" webLength="4" wId="FG11_ST2_G1_I1_IG6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG7">
+                            <Field id="0E0001D0027AA" label="2027. július" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A27" webLength="4" wId="FG11_ST2_G1_I1_IG7_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG8">
+                            <Field id="0E0001D0028AA" label="2027. augusztus" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A28" webLength="4" wId="FG11_ST2_G1_I1_IG8_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG9">
+                            <Field id="0E0001D0029AA" label="2027. szeptember" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A29" webLength="4" wId="FG11_ST2_G1_I1_IG9_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG10">
+                            <Field id="0E0001D0030AA" label="2027. október" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A30" webLength="4" wId="FG11_ST2_G1_I1_IG10_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG11">
+                            <Field id="0E0001D0031AA" label="2027. november" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A31" webLength="4" wId="FG11_ST2_G1_I1_IG11_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST2_G1_I1_IG12">
+                            <Field id="0E0001D0032AA" label="2027. december" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A32" webLength="4" wId="FG11_ST2_G1_I1_IG12_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2028. évi fizetendő adóval érintett hónapok" type="SUBTITLE" wId="FG11_ST3">
+                <Layout type="GROUP" wId="FG11_ST3_G1">
+                    <Layout type="INLINE" wId="FG11_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG1">
+                            <Field id="0E0001D0033AA" label="2028. január" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A33" webLength="4" wId="FG11_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG2">
+                            <Field id="0E0001D0034AA" label="2028. február" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A34" webLength="4" wId="FG11_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG3">
+                            <Field id="0E0001D0035AA" label="2028. március" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A35" webLength="4" wId="FG11_ST3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG4">
+                            <Field id="0E0001D0036AA" label="2028. április" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A36" webLength="4" wId="FG11_ST3_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG5">
+                            <Field id="0E0001D0037AA" label="2028. május" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A37" webLength="4" wId="FG11_ST3_G1_I1_IG5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG6">
+                            <Field id="0E0001D0038AA" label="2028. június" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A38" webLength="4" wId="FG11_ST3_G1_I1_IG6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG7">
+                            <Field id="0E0001D0039AA" label="2028. július" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A39" webLength="4" wId="FG11_ST3_G1_I1_IG7_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG8">
+                            <Field id="0E0001D0040AA" label="2028. augusztus" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A40" webLength="4" wId="FG11_ST3_G1_I1_IG8_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG9">
+                            <Field id="0E0001D0041AA" label="2028. szeptember" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A41" webLength="4" wId="FG11_ST3_G1_I1_IG9_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG10">
+                            <Field id="0E0001D0042AA" label="2028. október" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A42" webLength="4" wId="FG11_ST3_G1_I1_IG10_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_ST3_G1_I1_IG11">
+                            <Field id="0E0001D0043AA" label="2028. november" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A43" webLength="4" wId="FG11_ST3_G1_I1_IG11_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="16" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="ÖSSZESEN" type="SUBTITLE" wId="FG11_ST4">
+                <Layout grid="4" longLabel="true" type="VERTICAL" wId="FG11_ST4_V1">
+                    <Field ariaText="ÖSSZESEN" id="0E0001D0044AA" label="" labelGrid="5" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[04]A44" webLength="4" wId="FG11_ST4_V1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120014.html" id="120014" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120015</FieldGroupId>
+                    <FieldGroupId>120027</FieldGroupId>
+                    <FieldGroupId>120055</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120001" leaf="true" name="[01] TÁRSASÁGIADÓ-ELŐLEG" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120004" leaf="true" name="[02] INNOVÁCIÓS JÁRULÉKELŐLEG" parentId="ROOT_MENUITEM" pos="3" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120005</FieldGroupId>
+                    <FieldGroupId>120006</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120007" leaf="true" name="[03] ENERGIAELLÁTÓK JÖVEDELEMADÓ-ELŐLEGE" parentId="ROOT_MENUITEM" pos="4" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120010</FieldGroupId>
+                    <FieldGroupId>120011</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120009" leaf="true" name="[04] NÖVEKEDÉSI ADÓHITEL" parentId="ROOT_MENUITEM" pos="5" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120012</FieldGroupId>
+                    <FieldGroupId>120013</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120014"/>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120004"/>
+                <TileMenuItem id="120007"/>
+                <TileMenuItem id="120009"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>16827</CalcId>
+            <CalcId>16828</CalcId>
+            <CalcId>16829</CalcId>
+            <CalcId>16830</CalcId>
+            <CalcId>14692</CalcId>
+            <CalcId>14509</CalcId>
+            <CalcId>34</CalcId>
+            <CalcId>16764</CalcId>
+            <CalcId>28</CalcId>
+            <Msg>[01, 02, 03, 04] A [01], [02], [03] és [04] menüpont akkor tölthető ki, ha az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése és az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja mezők kitöltöttek! (Hibakód=&lt;M070&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>16831</CalcId>
+            <CalcId>16832</CalcId>
+            <CalcId>16833</CalcId>
+            <CalcId>16834</CalcId>
+            <CalcId>14693</CalcId>
+            <CalcId>14510</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>16765</CalcId>
+            <CalcId>31</CalcId>
+            <Msg>[01, 02, 03, 04] A [01], [02], [03] és [04] menüpont akkor tölthető ki, ha az [Azonosító adatok] menüpontban lévő átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja mezőben 2025.12.31. - 2026.12.30. közötti dátum szerepel. (Hibakód=&lt;M072&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>16858</CalcId>
+            <CalcId>16859</CalcId>
+            <CalcId>16860</CalcId>
+            <CalcId>16857</CalcId>
+            <CalcId>16855</CalcId>
+            <CalcId>16854</CalcId>
+            <CalcId>16856</CalcId>
+            <Msg>Ha az [Azonosító adatok] menüpontban  a csoportos társaságiadó-alany jelölése kódkocka értéke = 1, akkor a  [02], [03], [04] menüpontok  nem tölthetők ki. (Hibakód=&lt;M228&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="warning">
+            <CalcId>16841</CalcId>
+            <CalcId>158</CalcId>
+            <Msg>[Azonosító adatok] Ha az [Azonosító adatok] menüpontban lévő, jelenleg érvényes mérlegforduló nap kitöltött, akkor az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése kódkocka értéke csak "Üz" vagy "Eü" lehet (fordítva is igaz)! (Hibakód=&lt;M028&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="warning">
+            <CalcId>16842</CalcId>
+            <CalcId>16823</CalcId>
+            <Msg>[Azonosító adatok]  Az [Azonosító adatok] menüpontban az "Átalakulással érintett csoportos társaságiadó-alany csoporttagjának adószáma" mező csak akkor tölthető ki, ha a csoportos társaságiadó-alanyiság kódkocka értéke 1. (Hibakód=&lt;M110&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="warning">
+            <CalcId>16843</CalcId>
+            <CalcId>16824</CalcId>
+            <Msg>[04] Az [Azonosító adatok] menüpontban a növekedési adóhitel alkalmazásának jelölése kódkocka akkor tölthető ki, ha a csoportos társaságiadó-alany jelölése kódkocka üres. (Hibakód=&lt;M099&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>14282</CalcId>
+            <Msg>[Nyomtatvány] Kikapcsolt állapotban van "A program kezelje a számított mezőket" funkció! A program helyes működéséhez kérjük, hogy kapcsolja be a "Kitöltő beállításai" menüpontban - a "Dokumentum szintű beállítások" rovatban - "A program kezelje a számított mezőket" funkciót. (Hibakód=&lt;R171&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>173</CalcId>
+            <Msg>[Nyomtatvány] A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1047505/n018&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>16815</CalcId>
+            <Msg>[Azonosító adatok] Ha a csoportos társaságiadó-alany jelölése kódkocka=1 akkor a [01] menüponton a 01 sor kitöltésie kötelező! Ha a csoportos társaságiadó-alany jelölése kódkocka=2  akkor  legalább az egyik menüponton ([01], [02], [03], [04]) a 01 sor kötelezően kitöltendő! (Hibakód=&lt;M205&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>16835</CalcId>
+            <Msg>[01, 02, 03] Üres a bevallás [01] vagy [02] vagy [03] menüpont első sora, legalább egy nullát kell a [01] menüpont 01 vagy [02] menüpont 01 vagy [03] menüpont 01 sorába rögzíteni! (Hibakód=&lt;M200&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>16838</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban a "Csoportos társaságiadó-alany jelölése" kódkocka kitöltött  és a "Jelölje, ha a csoportos társaságiadó-alany csoporttagjának csoporttagsága jogutód nélküli megszűnéstől eltérő ok miatt szűnik meg" és az "Átalakulással érintett csoportos társaságiadó-alany csoporttagjának adószáma" mező üres, akkor a kitöltendő esedékességi hónapok nem lehetnek üresek. (Hibakód=&lt;R048&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>120</CalcId>
+            <Msg>[Azonosító adatok] Az adózó adószáma kötelezően kitöltendő! (Hibakód=&lt;M210&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>16821</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban az adószám vagy a csoportazonosító szám hibás!  Csoportazonosító szám esetében jelölje a csoportos társaságiadó-alany kódkockát.   Az adószám áfa kódja 1, 2 lehet. A csoportazonosító szám áfa kódja 6 lehet, az első három számjegye pedig 171 lehet. (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>123</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban hibás az adószám, a bevallást csak társas vállalkozások adhatják be! (Hibakód=&lt;M208&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>121</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1047387/a003&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>16798</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1047493/b002&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>16799</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1047468/b006&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>16800</CalcId>
+            <Msg>Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1047426/z019&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>16801</CalcId>
+            <Msg>A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;1047541/z020&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>16802</CalcId>
+            <Msg>[REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1047348/z021&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>16803</CalcId>
+            <Msg>[REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1047514/z022&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>16809</CalcId>
+            <Msg>Meghatalmazás, képviselet mezőcsoportban az eseti meghatalmazás csatolás, az állandó meghatalmazott, a pénzügyi képviselő és a törvényes képviselő jelölése mezők közül egyszerre csak egy lehet kitöltve. (Hibakód=&lt;h002&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>16810</CalcId>
+            <Msg>Meghatalmazás, képviselet mezőcsoportban csak a Kiemelt Adó- és Vámigazgatóság (51-es igazgatósági kód) illetékességéhez tartozó adózók jelölhetik, hogy pénzügyi képviselővel rendelkeznek. (Hibakód=&lt;h007&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>16851</CalcId>
+            <Msg>Ha a meghatalmazott, képviselő neve mező kitöltött, akkor az adóazonosító szám mező kitöltése is kötelező, és ha az adóazonosító szám mező kitöltött akkor a meghatalmazott, képviselő neve mező kitöltése is kötelező.  A meghatalmazott, képviselő azonosító száma kitöltése esetén 10 vagy 11 karakter hosszú lehet, és nem lehet azonos az adózó adóazonosító jelével vagy adószámával. (Hibakód=&lt;h010&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>16852</CalcId>
+            <Msg>Ha az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kitöltött, akkor a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltése is kötelező. Fordítva is igaz, ha a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltöttek, akkor az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kötelezően kitöltendő.  (Hibakód=&lt;h011&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="warning">
+            <CalcId>16811</CalcId>
+            <Msg>Meghatalmazás, képviselet mezőcsoportban jelölték, hogy állandó meghatalmazottként nyújtották be a nyomtatványt. A beérkezett bizonylatok esetében az állandó meghatalmazás tényét, érvényességét a NAV vizsgálja a már bejelentett adatok alapján. (Hibakód=&lt;h008&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>160</CalcId>
+            <Msg>[Azonosító adatok] Az  [Azonosító adatok] menüpontban hibás a vonalkód! (Hibakód=&lt;M220&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="warning">
+            <CalcId>161</CalcId>
+            <Msg>[Azonosító adatok] Figyelem! Az [Azonosító adatok] menüpontban a hibásnak minősített bevallás vonalkódja mezőt csak akkor szabad kitöltenie, ha az adóhatóság a hibásan benyújtott 26251-es bevallásáról értesítette. Javító bevallás esetén a teljes bevallást újra ki kell tölteni! (Hibakód=&lt;M219&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>16822</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban a jogelőd adószám (vagy a csoportazonosító szám) hibás!  Az adószám áfa kódja 1, 2 lehet. A csoportazonosító szám áfa kódja 6 lehet, az első három számjegye pedig 171 lehet. (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>14497</CalcId>
+            <Msg>[Azonosító adatok] Az adószám és a jogelőd adószámának első 8 számjegye nem lehet azonos!  (Hibakód=&lt;M074&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>14535</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1047508/q002&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="warning">
+            <CalcId>16836</CalcId>
+            <Msg>[Azonosító adatok] Ha a bevallásban nem az adózó jogelődjének adatait módosítja vagy pótolja, akkor a jogelőd adószáma rovatot üresen kell hagyni. (Hibakód=&lt;M017&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>129</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban az adózó neve kötelezően kitöltendő! (Hibakód=&lt;M209&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>166</CalcId>
+            <CalcId>167</CalcId>
+            <Msg>[Azonosító adatok] Az  [Azonosító adatok] menüpontban ha az ügyintéző neve ki van töltve, akkor a telefonszámát is kérjük kitölteni (fordítva is igaz)! (Hibakód=&lt;M201&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="warning">
+            <CalcId>14658</CalcId>
+            <Msg>[Azonosító adatok] Kérjük, hogy az esetleges későbbi egyeztetések érdekében - az [Azonosító adatok] menüpontban   - az ügyintéző neve és telefonszáma adatokat töltse ki! (Hibakód=&lt;M197&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>134</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése kódkocka kitöltése kötelező, értéke "Na", "Üz", "En" vagy "Eü" lehet! (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>159</CalcId>
+            <Msg>[Azonosító adatok] Ha az [Azonosító adatok] menüpontban lévő, jelenleg érvényes mérlegforduló nap üres, akkor az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése kódkocka értéke csak "Na" vagy "En" lehet (fordítva is igaz)! (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="warning">
+            <CalcId>157</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban hibás a mérlegforduló napjának dátuma! A jelenleg érvényes és hatályos mérlegforduló nap nem lehet nagyobb az átalakulás napjánál! (Hibakód=&lt;M206&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>16850</CalcId>
+            <Msg>[Azonosító adatok] A "Jelölje, ha az adóéven belül ismételten csoporttagság megszűnése történt " mező csak akkor tölthető ki,  ha csoportos társaságiadó-alany (a "Csoportos társaságiadó-alany jelölése" kódkocka értéke: 1), az "Átalakulással érintett csoportos társaságiadó-alany csoporttagjának adószáma" mező nincs kitöltve, az adóévben korábban már nyújtott be 26251 sz. bevallást a csoporttag csoportos társaságiadó-alanyból való kilépése miatt, s most ismételten csoporttagság megszűnése történt. (Hibakód=&lt;M227&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="warning">
+            <CalcId>16849</CalcId>
+            <Msg>[Azonosító adatok] Figyelem! Az [Azonosító adatok] menüpontban levő "Jelölje, ha az adóéven belül ismételten csoporttagság megszűnése történt " mezőt csak akkor szabad kitöltenie, ha az adóévben korábban már nyújtott be 26251 sz. bevallást a csoporttag csoportos társaságiadó-alanyból való kilépése miatt, s most ismételten csoporttagság megszűnése történt. (Hibakód=&lt;M224&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>165</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban lévő átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja mező kitöltése kötelező, és a 2025.12.31. - 2026.12.30. közötti időtartamba kell hogy essen! (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>149</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka kitöltése [01]  menüpont 01 sor értéke &gt; 0 vagy [02] menüpont 01 sor értéke &gt; 0 vagy [03] menüpont 01 sor értéke &gt; 0 vagy [04] menüpont 01 sor értéke &gt; 0 esetén kötelező, értéke 1, 2 vagy 3 lehet! (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>150</CalcId>
+            <Msg>[Azonosító adatok] Az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka nem tölthető ki nullás bevallás esetén!   (Hibakód=&lt;M034&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>14536</CalcId>
+            <Msg>[01] Ha a menüpont bármelyik rovata vagy sora  kitöltött, akkor az 01 sornak kitöltöttnek kell lennie! (Hibakód=&lt;M058&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="error">
+            <CalcId>14689</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban lévő, jelenleg érvényes mérlegforduló nap mező üres és az "E" jelű bevallási időszak üres a bevallásban, akkor 2027 júliustól - 2028 júniusig terjedő esedékességi hónapok nem tartalmaznak értéket! (Hibakód=&lt;M079&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>14695</CalcId>
+            <CalcId>14696</CalcId>
+            <CalcId>16768</CalcId>
+            <Msg>[Azonosító adatok] Ha az adózó a [Azonosító adatok] menüpontban jelölte az arra szolgáló kódkockában, hogy nem alanya a társasági adónak (kisvállalati adó alanya), akkor a [02]-es menüpont (A) mezőcsoport (Az innovációs járulékelőleg-kötelezettség meghatározása) kitöltése kötelező, a [01]-es menüpont (A) mezőcsoport (A társaságiadóelőleg-kötelezettség meghatározása) és a [04]-es menüpont (A) mezőcsoport ( A növekedési adóhitel összegére jutó, még fizetendő adó meghatározása) csak üres lehet, a [03]-as menüpont (A) mezőcsoport ( Az energiaellátók jövedelemadó-előleg kötelezettségének meghatározása) kitölthető! (Hibakód=&lt;M222&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="warning">
+            <CalcId>95</CalcId>
+            <CalcId>105</CalcId>
+            <CalcId>114</CalcId>
+            <CalcId>116</CalcId>
+            <CalcId>119</CalcId>
+            <CalcId>14505</CalcId>
+            <CalcId>14506</CalcId>
+            <CalcId>14507</CalcId>
+            <CalcId>16790</CalcId>
+            <CalcId>16791</CalcId>
+            <CalcId>16780</CalcId>
+            <Msg>[01, 02, 03, 04] Nagyságrendi vizsgálat, ellenőrizze a kitöltés helyességét, ha: [01] menüpont 01-03., [02] menüpont 01-02., [03] menüpont, 01-03., [04] menüpont 01-04. soroknál a beírt adat &gt;= 6 karakter! (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="error">
+            <CalcId>96</CalcId>
+            <CalcId>97</CalcId>
+            <Msg>[01] Nem eltérő üzleti év esetén (üzleti év = En, Na), ha az [Azonosító adatok] menüpontban az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja május 31. vagy ennél korábbi, akkor 01 sor &lt;= 02 sor! Eltérő üzleti év esetén (üzleti év = Eü, Üz), ha az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja a bevallási időszak előtti utolsó mérlegforduló nap + ötödik hónap utolsó napja vagy ennél korábbi, akkor 01 sor &lt;= 02 sor! (Hibakód=&lt;R008&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="error">
+            <CalcId>99</CalcId>
+            <CalcId>100</CalcId>
+            <Msg>[01] Nem eltérő üzleti év esetén (üzleti év = En, Na), ha az [Azonosító adatok] menüpontban az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja május 31. utáni, akkor 01 sor = 02 sor! Eltérő üzleti év esetén (üzleti év = Eü, Üz), ha az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja a bevallási időszak előtti utolsó mérlegforduló nap + ötödik hónap utolsó napja utáni, akkor 01 sor = 02 sor! (Hibakód=&lt;R009&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="error">
+            <CalcId>102</CalcId>
+            <CalcId>14524</CalcId>
+            <CalcId>14659</CalcId>
+            <Msg>[01] Ha a 01 sor értéke = 0, akkor a menüpont 02 és 03 sora üres és a (B) mezőcsoport nem tartalmaz értéket! (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="error">
+            <CalcId>103</CalcId>
+            <CalcId>104</CalcId>
+            <CalcId>113</CalcId>
+            <CalcId>16840</CalcId>
+            <Msg>[01] Ha 01 sor értéke &gt; 0, akkor 02 sor  &gt; 0 és 03 sor &gt; 0, kivéve, ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3! (ekkor ha 01 sor értéke &gt; 0, akkor 02 sor &gt; 0 és 03 sor kitöltött és 03 sor &gt;=0)! (Hibakód=&lt;R007&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="error">
+            <CalcId>106</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 1 és 01 sor értéke &gt; 0 és 01 sor = 02 sor , akkor 03 sor = 01 sor = 02 sor! (Hibakód=&lt;R001&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="error">
+            <CalcId>107</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 1 és 01 sor értéke &gt; 0 és 02 sor &gt; 01 sor, akkor 03 sor  = 02 sor!  (Hibakód=&lt;R002&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="error">
+            <CalcId>108</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 2 és 01 sor értéke &gt; 0 és 01 sor = 02 sor, akkor 03 sor = 01 sor = 02 sor! (Hibakód=&lt;R003&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="error">
+            <CalcId>109</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 2 és 01 sor értéke &gt; 0 és 02 sor &gt; 01 sor, akkor 03 sor = 02 sor!  (Hibakód=&lt;R004&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="error">
+            <CalcId>111</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3 és 01 sor értéke &gt; 0 és 01 sor  = 02 sor, akkor 03 sor &lt;= 02 sor! (Hibakód=&lt;R005&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="error">
+            <CalcId>112</CalcId>
+            <Msg>[01] Ha az  [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3 és 01 sor értéke &gt; 0 és 02 sor &gt; 01 sor , akkor 03 sor &lt;= 02 sor! (Hibakód=&lt;R006&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="error">
+            <CalcId>16839</CalcId>
+            <Msg>[01] Ha az [Azonosító adatok] menüpontban a "Csoportos társaságiadó-alany jelölése" kódkocka értéke 1, akkor a bevallásra kötelezett kódja csak "A" vagy "B" lehet! (Hibakód=&lt;R049&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="error">
+            <CalcId>154</CalcId>
+            <Msg>[01] Ha a 03. sor értéke &gt; 0, akkor a bevallásra kötelezett kódjának kitöltöttnek kell lennie! (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="error">
+            <CalcId>155</CalcId>
+            <Msg>[01] Ha 01 sor értéke &gt; 20000, akkor a bevallásra kötelezett kódja csak "A" vagy "C" lehet!  (Hibakód=&lt;R046&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="error">
+            <CalcId>156</CalcId>
+            <Msg>[01] Ha 0 &lt; 01 sor &lt;= 20000, akkor a bevallásra kötelezett kódja csak "B" vagy "D" lehet! (Hibakód=&lt;R047&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="error">
+            <CalcId>14664</CalcId>
+            <CalcId>14666</CalcId>
+            <Msg>[01] Ha a 03 sor értéke = 0 vagy üres, akkor a (B) mezőcsoport nem tartalmaz értéket, kivéve, ha az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3! (ekkor az esedékességi hónapok nem tartalmaznak értéket)! (Hibakód=&lt;M014&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="error">
+            <CalcId>115</CalcId>
+            <Msg>[02] Ha a menüpont bármelyik rovata vagy sora kitöltött, akkor a 01 sornak kitöltöttnek kell lennie! (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="error">
+            <CalcId>117</CalcId>
+            <Msg>[02] Ha a 02 sor értéke &gt; 0, akkor a 01 sor értéke &gt; 0! (Hibakód=&lt;R151&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="error">
+            <CalcId>118</CalcId>
+            <Msg>[02] Ha a 01 sor  kitöltött, akkor a 02 sornak is kitöltöttnek kell lennie! (Hibakód=&lt;R152&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="error">
+            <CalcId>16825</CalcId>
+            <Msg>[02] Ha a 02 sor értéke = 0 vagy üres, akkor a (B) mezőcsoport  nem tartalmaz értéket! (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="error">
+            <CalcId>14537</CalcId>
+            <Msg>[03] Ha a menüpont bármelyik rovata vagy sora kitöltött, akkor az 01 sornak kitöltöttnek kell lennie! (Hibakód=&lt;M084&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="error">
+            <CalcId>14690</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban lévő, jelenleg érvényes mérlegforduló nap mező üres és az "E" jelű bevallási időszak üres a bevallásban, akkor  2027 júliustól - 2028 júniusig  terjedő esedékességi hónapok nem tartalmaznak értéket! (Hibakód=&lt;M080&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="error">
+            <CalcId>14552</CalcId>
+            <CalcId>14554</CalcId>
+            <Msg>[03] Nem eltérő üzleti év esetén (üzleti év = En, Na), ha az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja május 31. vagy ennél korábbi, akkor 01 sor  &lt;= 02 sor! Eltérő üzleti év esetén (üzleti év = Eü, Üz), ha az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja a bevallási időszak előtti utolsó mérlegforduló nap + ötödik hónap utolsó napja vagy ennél korábbi, akkor 01 sor &lt;= 02 sor! (Hibakód=&lt;R187&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="error">
+            <CalcId>14553</CalcId>
+            <CalcId>14557</CalcId>
+            <Msg>[03] Nem eltérő üzleti év esetén (üzleti év = En, Na), ha az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja május 31. utáni, akkor 01 sor = 02 sor! Eltérő üzleti év esetén (üzleti év = Eü, Üz), ha az átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja a bevallási időszak előtti utolsó mérlegforduló nap + ötödik hónap utolsó napja utáni, akkor 01 sor = 02 sor! (Hibakód=&lt;R188&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="error">
+            <CalcId>14548</CalcId>
+            <CalcId>14547</CalcId>
+            <CalcId>14549</CalcId>
+            <Msg>[03] Ha a 01 sor értéke &gt; 0, akkor 02 sor &gt; 0 és 03 sor &gt; 0, kivéve, ha az  [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3! (ekkor ha 01 sor értéke &gt; 0, akkor 02 sor &gt; 0)! (Hibakód=&lt;R186&gt;)</Msg>
+        </Message>
+        <Message id="73" msgLevel="error">
+            <CalcId>14662</CalcId>
+            <CalcId>14660</CalcId>
+            <CalcId>14661</CalcId>
+            <Msg>[03] Ha a 01 sor értéke = 0, akkor a menüpont 02, 03 sora üres és a (B) mezőcsoport  nem tartalmaz értéket! (Hibakód=&lt;M081&gt;)</Msg>
+        </Message>
+        <Message id="74" msgLevel="error">
+            <CalcId>14538</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 1 és 01 sor értéke &gt; 0 és 01 sor = 02 sor, akkor 03 sor = 01 sor = 02 sor!   (Hibakód=&lt;R180&gt;)</Msg>
+        </Message>
+        <Message id="75" msgLevel="error">
+            <CalcId>14540</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 1 és 01 sor értéke &gt; 0 és 02 sor &gt; 01 sor, akkor 03 sor = 02 sor!  (Hibakód=&lt;R181&gt;)</Msg>
+        </Message>
+        <Message id="76" msgLevel="error">
+            <CalcId>14545</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 2 és 01 sor értéke &gt; 0 és 02 sor &gt; 01 sor, akkor 03 sor = 02 sor!  (Hibakód=&lt;R183&gt;)</Msg>
+        </Message>
+        <Message id="77" msgLevel="error">
+            <CalcId>14546</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 2 és 01 sor értéke &gt; 0 és 01 sor = 02 sor, akkor 03 sor = 01 sor = 02 sor!  (Hibakód=&lt;R182&gt;)</Msg>
+        </Message>
+        <Message id="78" msgLevel="error">
+            <CalcId>14539</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3 és 01 sor értéke &gt; 0 és 01 sor = 02 sor, akkor 03 sor &lt;= 02 sor! (Hibakód=&lt;R184&gt;)</Msg>
+        </Message>
+        <Message id="79" msgLevel="error">
+            <CalcId>14544</CalcId>
+            <Msg>[03] Ha az [Azonosító adatok] menüpontban az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3 és 01 sor értéke &gt; 0 és 02 sor &gt; 01 sor, akkor 03 sor &lt;= 02 sor! (Hibakód=&lt;R185&gt;)</Msg>
+        </Message>
+        <Message id="80" msgLevel="error">
+            <CalcId>14512</CalcId>
+            <Msg>[03] Ha 03 sor értéke &gt; 0, akkor a bevallásra kötelezett kódjának kitöltöttnek kell lennie! (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="81" msgLevel="error">
+            <CalcId>14533</CalcId>
+            <Msg>[03] Ha 01 sor értéke &gt; 5000, akkor a bevallásra kötelezett kódja csak "A" lehet! (Hibakód=&lt;R189&gt;)</Msg>
+        </Message>
+        <Message id="82" msgLevel="error">
+            <CalcId>14534</CalcId>
+            <Msg>[03] Ha 0 &lt; 01 sor &lt;= 5000, akkor a bevallásra kötelezett kódja csak "B" lehet! (Hibakód=&lt;R190&gt;)</Msg>
+        </Message>
+        <Message id="83" msgLevel="error">
+            <CalcId>14663</CalcId>
+            <CalcId>14665</CalcId>
+            <Msg>[03] Ha a 03 sor értéke = 0 vagy üres, akkor a (B) mezőcsoport nem tartalmaz értéket, kivéve, ha az adóelőleg, illetve járulékelőleg meghatározásának módja kódkocka értéke = 3! (ekkor az esedékességi hónapok nem tartalmaznak értéket)! (Hibakód=&lt;M082&gt;)</Msg>
+        </Message>
+        <Message id="84" msgLevel="error">
+            <CalcId>16774</CalcId>
+            <Msg>[04] Ha az [Azonosító adatok] menüpontban levő növekedési adóhitel alkalmazásának jelölése kódkocka kitöltött, akkor a [04] menüpont 01 sorának kitöltése kötelező! Ha a [04] menüpont 01 sora kitöltött, akkor az [Azonosító adatok] menüpont növekedési adóhitel alkalmazásának jelölése kódkockájának kitöltöttnek kell lennie! (Hibakód=&lt;M087&gt;)</Msg>
+        </Message>
+        <Message id="85" msgLevel="error">
+            <CalcId>16779</CalcId>
+            <Msg>[04] Ha a menüpont bármelyik rovata vagy sora kitöltött, akkor a 01 sornak kitöltöttnek kell lennie! (Hibakód=&lt;M085&gt;)</Msg>
+        </Message>
+        <Message id="86" msgLevel="error">
+            <CalcId>16781</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <CalcId>16777</CalcId>
+            <Msg>[02] Ha a 01 sor értéke = 0 vagy üres, akkor a menüpont 02, 03, 04 sora üres és az esedékességi hónapok nem tartalmaznak értéket! (Hibakód=&lt;M095&gt;)</Msg>
+        </Message>
+        <Message id="87" msgLevel="error">
+            <CalcId>16772</CalcId>
+            <CalcId>16773</CalcId>
+            <Msg>[04] Ha a 01 sor értéke &gt; 0, akkor a 02 és 03 sorok  kitöltése kötelező! (Hibakód=&lt;M088&gt;)</Msg>
+        </Message>
+        <Message id="88" msgLevel="error">
+            <CalcId>16785</CalcId>
+            <Msg>[04] A 02 sor értéke = 01 sor * 0,09. (Hibakód=&lt;M096&gt;)</Msg>
+        </Message>
+        <Message id="89" msgLevel="error">
+            <CalcId>16775</CalcId>
+            <Msg>[04] Ha a 04 sor értéke &gt; 0, akkor a 04 sorban lévő összegnek meg kell egyeznie az összesen rovatban  lévő összeggel! (Hibakód=&lt;M093&gt;)</Msg>
+        </Message>
+        <Message id="90" msgLevel="error">
+            <CalcId>16792</CalcId>
+            <Msg>[04] A 02 sor értéke &gt;= legyen a 03 sor értékénél. (Hibakód=&lt;M089&gt;)</Msg>
+        </Message>
+        <Message id="91" msgLevel="error">
+            <CalcId>16778</CalcId>
+            <CalcId>16786</CalcId>
+            <Msg>[04] Ha 04 sor értéke &gt; 0, akkor az esedékességi hónapok közül legalább az egyik esedékességi hónap kitöltése kötelező! Ha 04 sor értéke = 0 vagy üres, akkor esedékességi hónap nem lehet kitöltött! (Hibakód=&lt;M091&gt;)</Msg>
+        </Message>
+        <Message id="92" msgLevel="warning">
+            <CalcId>16789</CalcId>
+            <Msg>[04] Az esedékességi hónapokat attól függően kell kitölteni, hogy mely negyedév(ek)re vonatkozó részlet(ek) került(ek) megfizetésre az adózó és/vagy jogelőd(ök) által, és mely negyedév(ek)re kell még az adózónak a jogelőd(ök)re vonatkozó határidő(k) figyelembe vételével az esedékes részlete(ke)t megfizetni. (Hibakód=&lt;M097&gt;)</Msg>
+        </Message>
+        <Message id="93" msgLevel="error">
+            <CalcId>77</CalcId>
+            <CalcId>78</CalcId>
+            <Msg>[Azonosító adatok] Ha az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése kódkocka értéke "En" vagy "Eü", akkor az "E" jelű bevallási időszakot kell kitölteni, ahol a bevallási időszak - tól dátuma = átalakulás napját/csoportos társaságiadó-alany, csoporttagság megszűnésének  napját követő 2. hónap első napja és a bevallási időszak a kezdéstől számított 1 évig tart! (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="94" msgLevel="error">
+            <CalcId>82</CalcId>
+            <Msg>[02] Ha üres a bevallás [02] menüpontja, akkor az [Azonosító adatok] menüpontban lévő menüpontkitöltés kódkocka [02] menüpontra vonatkozó jelölése is üres (fordítva is igaz)!  (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="95" msgLevel="error">
+            <CalcId>93</CalcId>
+            <CalcId>92</CalcId>
+            <Msg>[Azonosító adatok] Ha az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése kódkocka értéke "Üz", akkor az "Ü" jelű bevallási időszakot kell kitölteni, ahol a bevallási időszak - tól dátuma = átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja + 1 nap, az - ig dátuma = mérlegforduló napot követő év 6. hónap utolsó napja! (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="96" msgLevel="error">
+            <CalcId>14499</CalcId>
+            <Msg>[01] Ha üres a bevallás [01] menüpontja, akkor az [Azonosító adatok] menüpontban lévő menüpontkitöltés kódkocka [01] menüpontra vonatkozó jelölése is üres (fordítva is igaz)!  (Hibakód=&lt;M057&gt;)</Msg>
+        </Message>
+        <Message id="97" msgLevel="error">
+            <CalcId>14501</CalcId>
+            <Msg>[03] Ha üres a bevallás [03] menüpontja, akkor az [Azonosító adatok] menüpontban lévő menüpontkitöltés kódkocka [03] menüpontra vonatkozó jelölése is üres (fordítva is igaz)! (Hibakód=&lt;M083&gt;)</Msg>
+        </Message>
+        <Message id="98" msgLevel="error">
+            <CalcId>14628</CalcId>
+            <CalcId>14630</CalcId>
+            <CalcId>14632</CalcId>
+            <CalcId>14634</CalcId>
+            <CalcId>14636</CalcId>
+            <CalcId>14638</CalcId>
+            <CalcId>14640</CalcId>
+            <CalcId>14642</CalcId>
+            <CalcId>14644</CalcId>
+            <CalcId>14646</CalcId>
+            <CalcId>14648</CalcId>
+            <CalcId>14650</CalcId>
+            <CalcId>14652</CalcId>
+            <CalcId>14654</CalcId>
+            <CalcId>14656</CalcId>
+            <CalcId>14629</CalcId>
+            <CalcId>14633</CalcId>
+            <CalcId>14637</CalcId>
+            <CalcId>14641</CalcId>
+            <CalcId>14645</CalcId>
+            <CalcId>14649</CalcId>
+            <CalcId>14653</CalcId>
+            <CalcId>14657</CalcId>
+            <CalcId>14631</CalcId>
+            <CalcId>14639</CalcId>
+            <CalcId>14647</CalcId>
+            <CalcId>14655</CalcId>
+            <CalcId>14635</CalcId>
+            <CalcId>14651</CalcId>
+            <CalcId>14643</CalcId>
+            <Msg>[03] Hibás az előleg számítása! Amennyiben kitöltő programot használ, kérjük, kapcsolja be a "Kitöltő beállításai" menüpontban - a "Dokumentum szintű beállítások" rovatban - "A program kezelje a számított mezőket" funkciót. (Hibakód=&lt;M216&gt;)</Msg>
+        </Message>
+        <Message id="99" msgLevel="error">
+            <CalcId>14574</CalcId>
+            <CalcId>14576</CalcId>
+            <CalcId>14578</CalcId>
+            <CalcId>14603</CalcId>
+            <CalcId>14605</CalcId>
+            <CalcId>14607</CalcId>
+            <CalcId>14609</CalcId>
+            <CalcId>14611</CalcId>
+            <CalcId>14613</CalcId>
+            <CalcId>14615</CalcId>
+            <CalcId>14617</CalcId>
+            <CalcId>14619</CalcId>
+            <CalcId>14621</CalcId>
+            <CalcId>14623</CalcId>
+            <CalcId>14625</CalcId>
+            <CalcId>14577</CalcId>
+            <CalcId>14604</CalcId>
+            <CalcId>14608</CalcId>
+            <CalcId>14612</CalcId>
+            <CalcId>14616</CalcId>
+            <CalcId>14620</CalcId>
+            <CalcId>14624</CalcId>
+            <CalcId>14575</CalcId>
+            <CalcId>14606</CalcId>
+            <CalcId>14614</CalcId>
+            <CalcId>14622</CalcId>
+            <CalcId>14579</CalcId>
+            <CalcId>14618</CalcId>
+            <CalcId>14610</CalcId>
+            <CalcId>14626</CalcId>
+            <Msg>[01] Hibás a megadott adat, vagy nem a megfelelő esedékességi hónap van kitöltve! Ha az [Azonosító adatok] menüpontban a "Csoportos társaságiadó-alany jelölése" VAGY a "Jelölje, ha a csoportos társaságiadó-alany csoporttagjának csoporttagsága jogutód nélküli megszűnéstől eltérő ok miatt szűnik meg" kódkockák közül valamelyik kitöltött, ÉS az "Átalakulással érintett csoportos társaságiadó-alany csoporttagjának adószáma" mező üres, akkor a kitöltendő esedékességi hónapok szabadon írhatóak. Amennyiben kitöltő programot használ, kérjük, kapcsolja be a "Kitöltő beállításai" menüpontban - a "Dokumentum szintű beállítások" rovatban - "A program kezelje a számított mezőket" funkciót. (Hibakód=&lt;M217&gt;)</Msg>
+        </Message>
+        <Message id="100" msgLevel="error">
+            <CalcId>16761</CalcId>
+            <Msg>[04] Ha üres a bevallás [04] menüpontja, akkor az [Azonosító adatok] menüpontban lévő menüpontkitöltés kódkocka [04] menüpontra vonatkozó jelölése is üres (fordítva is igaz)!  (Hibakód=&lt;M086&gt;)</Msg>
+        </Message>
+        <Message id="101" msgLevel="error">
+            <CalcId>16769</CalcId>
+            <Msg>[04] Az összesen rovat értéke  = esedékességi hónapok értékének összesenjével, ha a 04 sor értéke &gt; 0. (Hibakód=&lt;M092&gt;)</Msg>
+        </Message>
+        <Message id="102" msgLevel="error">
+            <CalcId>14281</CalcId>
+            <Msg>[MEGJ] Ha a lap kitöltött, akkor az oldalszám is kitöltendő folyamatos számozással! (Hibakód=&lt;1047333/R170&gt;)</Msg>
+        </Message>
+        <Message id="103" msgLevel="error">
+            <CalcId>75</CalcId>
+            <Msg>[02] Az összesen rovat értéke  = esedékességi hónapok értékének összesenjével. A két érték nem egyezik meg! (Hibakód=&lt;R159&gt;)</Msg>
+        </Message>
+        <Message id="104" msgLevel="error">
+            <CalcId>14521</CalcId>
+            <Msg>[03] Az összesen rovat értéke  = esedékességi hónapok értékének összesenjével. A két érték nem egyezik meg! (Hibakód=&lt;R191&gt;)</Msg>
+        </Message>
+        <Message id="105" msgLevel="error">
+            <CalcId>14532</CalcId>
+            <Msg>[01] Az összesen rovat értéke = esedékességi hónapok értékének összesenjével. A két érték nem egyezik meg! (Hibakód=&lt;R033&gt;)</Msg>
+        </Message>
+        <Message id="106" msgLevel="error">
+            <CalcId>16787</CalcId>
+            <Msg>[04] A 04 sor értéke = 02 sor - 03 sor különbözetével, ha a 01 sor értéke &gt; mint 0, és 02 sor értéke nagyobb a 03 sor értékénél (04 = 02 - 03, ha 01 &gt; 0 és 02 &gt; 03). A 04 sor értéke = 0, ha a 02 sor értéke megegyezik a  03 sor értékével (04 = (beírt) 0, ha 02 = 03). (Hibakód=&lt;M090&gt;)</Msg>
+        </Message>
+        <Message id="107" msgLevel="error">
+            <CalcId>90</CalcId>
+            <CalcId>89</CalcId>
+            <Msg>[Azonosító adatok] Ha az [Azonosító adatok] menüpontban lévő üzleti év meghatározásának jelölése kódkocka értéke "Na", akkor az "N" jelű bevallási időszakot kell kitölteni, ahol a bevallási időszak - tól dátuma = átalakulás napja/csoportos társaságiadó-alany, csoporttagság megszűnésének napja + 1 nap, az - ig dátuma = 2027.06.30.! (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="108" msgLevel="error">
+            <CalcId>16848</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1068152/w010&gt;)</Msg>
+        </Message>
+        <Message id="109" msgLevel="error">
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>181</CalcId>
+            <Msg>[02] Hibás az előleg számítása! Amennyiben kitöltő programot használ, kérjük, kapcsolja be a "Kitöltő beállításai" menüpontban - a "Dokumentum szintű beállítások" rovatban - "A program kezelje a számított mezőket" funkciót. (Hibakód=&lt;M218&gt;)</Msg>
+        </Message>
+        <Message id="110" msgLevel="warning">
+            <CalcId>100004</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120015</SearchFieldGroupId>
+        <SearchFieldGroupId>120027</SearchFieldGroupId>
+        <SearchFieldGroupId>120055</SearchFieldGroupId>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <SearchFieldGroupId>120006</SearchFieldGroupId>
+        <SearchFieldGroupId>120010</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+        <SearchFieldGroupId>120012</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <ValuesList id="-2071623592" index="1">
+            <List>Na=naptári éves adózó</List>
+            <List>Üz=eltérő üzleti éves adózó</List>
+            <List>En=európai részvénytársaságként, európai szövetkezetként naptári éves adózó</List>
+            <List>Eü=európai részvénytársaságként, európai szövetkezetként eltérő üzleti éves adózó</List>
+            <Value>Na</Value>
+            <Value>Üz</Value>
+            <Value>En</Value>
+            <Value>Eü</Value>
+        </ValuesList>
+        <ValuesList id="-897696290" index="2">
+            <List>1=jogelőddel azonos</List>
+            <List>2=összesített</List>
+            <List>3=megosztott</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+        </ValuesList>
+        <ValuesList id="1688413252" index="3">
+            <List>1=Csoportos társasági adóalanyként</List>
+            <List>2=Csoporttagként</List>
+            <Value>1</Value>
+            <Value>2</Value>
+        </ValuesList>
+        <ValuesList id="1224909820" index="4">
+            <List>A=havi esedékesség: A3 rovat adata osztva 12-vel</List>
+            <List>B=negyedéves esedékesség: A3 rovat adata osztva 4-el</List>
+            <List>C=mg ágazat havi esedékesség: A3 rovat adatának 3.3 százaléka, 6.6 százaléka 10 százaléka, 13.4 százaléka</List>
+            <List>D=mg ágazat negyedéves esedékesség: A3 rovat adatának 10 százaléka, 20 százaléka, 30 százaléka, 40 százaléka</List>
+            <Value>A</Value>
+            <Value>B</Value>
+            <Value>C</Value>
+            <Value>D</Value>
+        </ValuesList>
+        <ValuesList id="1673720076" index="5">
+            <List>A=havi esedékesség: A3 rovat adata osztva 12-vel</List>
+            <List>B=negyedéves esedékesség: A3 rovat adata osztva 4-el</List>
+            <Value>A</Value>
+            <Value>B</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
